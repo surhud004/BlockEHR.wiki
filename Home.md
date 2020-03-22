@@ -18,6 +18,13 @@ Infura API |
 EJS (v3.0.1) + Bootstrap (v4.4.1) + Web3 (v1.2.6) |
 Metamask (v7.7.8) |
 
+## Future Work
+1. Adding a text option if the user just wants to send a message instead of a file.
+2. Notification system which will notify users when they receive new files.
+3. Verification of the files as not spam which are being uploaded.
+4. Removing the server code, re-building the app with front-end and deploying the app on IPFS to be fully decentralized.
+5. Optimizing and fully testing the code so that the contract can be deployed on Ethereum mainnet.
+
 ## Installation on Localhost
 1. Clone this repository
 2. Install [NodeJS](https://nodejs.org/en/download/)
